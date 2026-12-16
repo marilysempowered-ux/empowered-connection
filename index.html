@@ -76,14 +76,16 @@
 
   /* ── HERO ────────────────────────────────────────────────── */
   .hero {
-    position: relative; min-height: 500px;
+    position: relative; min-height: 560px; background: var(--peach-light);
     display: flex; align-items: center; justify-content: center;
     text-align: center; overflow: hidden; padding: 6rem 2rem;
   }
   .hero-bg {
-    position: absolute; inset: 0;
-    background-image: url('IMG_8867.jpg');
-    background-size: cover; background-position: center 15%;
+    position: absolute; top: 0; bottom: 0; right: 0; width: 72%;
+    background-image: url('hero-couple.jpg');
+    background-size: cover; background-position: right center;
+    -webkit-mask-image: linear-gradient(to right, transparent 0, rgba(0,0,0,0.15) 18%, rgba(0,0,0,0.55) 40%, #000 70%);
+    mask-image: linear-gradient(to right, transparent 0, rgba(0,0,0,0.15) 18%, rgba(0,0,0,0.55) 40%, #000 70%);
   }
   .hero-overlay {
     position: absolute; inset: 0;
@@ -91,7 +93,7 @@
   }
   .hero-content {
     position: relative; z-index: 2;
-    max-width: 980px; margin: 0 auto; width: 100%;
+    max-width: 980px; margin: 0 auto 0 0; width: 62%;
   }
 
   /* "You already know more" split layout */
@@ -105,7 +107,7 @@
   .hero-desires {
     font-family: var(--serif); font-style: italic;
     font-weight: 700;
-    font-size: clamp(0.85rem, 1.3vw, 1.1rem);
+    font-size: clamp(0.95rem, 1.5vw, 1.25rem);
     color: var(--accent); opacity: 0.75;
     letter-spacing: 0.08em;
     margin: 0.5rem 0;
@@ -123,20 +125,33 @@
     font-style: italic;
     color: var(--accent-hover);
   }
-  .hero-turning {
-    font-family: var(--serif); font-style: italic; font-weight: 400;
-    font-size: clamp(2.3rem, 2vw, 4rem);
-    color: #FAEAD1;
-    text-shadow: 0 2px 12px rgba(90,8,32,0.5); margin-bottom: 3rem;
-    opacity: 1.2;
-  }
+.hero-turning {
+  font-family: var(--serif); font-style: italic; font-weight: 700;
+  font-size: clamp(1.5rem, 2.2vw, 2.1rem);
+  color: #3d0516;
+  display: inline-block;
+  padding: 0.4rem 1.2rem;
+  background: rgba(250,235,212,0.75);
+  border-radius: 50px;
+  box-shadow: 0 0 30px 18px rgba(250,235,212,0.75);
+  text-shadow: 0 0 6px rgba(250,235,212,1), 0 0 16px rgba(250,235,212,0.9);
+  margin-bottom: 3rem;
+}
+.hero-turning span { color: var(--accent) !important; font-weight: 700; }
+  
   .hero-artist {
     font-family: var(--serif); font-weight: 700;
-    font-size: clamp(1.5rem, 2.4vw, 6rem);
+    font-size: clamp(1.3rem, 2vw, 5rem);
     color: var(--accent-deep); margin-bottom: -2rem;
     letter-spacing: 0.02em;
   }
   .hero-artist em { font-style: italic; color: var(--accent-hover); }
+  .hero-support {
+    font-family: var(--serif); font-style: italic; font-weight: 400;
+    font-size: clamp(1.4rem, 2.2vw, 2rem);
+    color: var(--accent-deep); margin-top: 2.75rem; line-height: 1.5;
+  }
+  .hero-support em { font-style: italic; font-weight: 700; color: var(--accent-hover); }
   .hero-welcome {
     font-family: var(--script);
     font-size: clamp(2.8rem, 5vw, 4.5rem);
@@ -448,6 +463,8 @@
 
   /* ── RESPONSIVE ──────────────────────────────────────────── */
   @media (max-width: 960px) {
+    .hero-content { width: 100%; margin: 0 auto; }
+    .hero-bg { width: 100%; -webkit-mask-image: none; mask-image: none; }
     nav { padding: 0 1rem; }
     .nav-links { display: none; }
     .testi-grid { grid-template-columns: 1fr; }
@@ -485,9 +502,10 @@
     <h1 class="hero-line1">You already know <em class="hero-more">more</em></h1>
     <p class="hero-desires">connection · depth · authenticity · pleasure · sensuality · vitality · turn on · feeling met</p>
     <p class="hero-line2">is possible.</p>
-    <p class="hero-turning">Let's turn your <span style="color:#fff3ef;">knowing</span> into <span style="color:#fff3ef;">experiencing</span>.</p>
+    <p class="hero-turning">Want to turn your <span style="color:#fff3ef;">knowing</span> into <span style="color:#fff3ef;">experiencing</span>?</p>
     <span class="hero-welcome">Welcome.</span>
-        <p class="hero-artist">You are an <em>Intimacy Artist</em>.</p></p>
+        <p class="hero-artist">You are an <em>Intimacy Artist</em>...</p>
+    <p class="hero-support">and I support you in creating <em>your masterpiece.</em></p>
 
   </div>
 </section>
