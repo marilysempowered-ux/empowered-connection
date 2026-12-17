@@ -98,7 +98,7 @@ var IA_POPUP_HTML = `
                       <div data-paragraph="true"><span style="font-family:Libre-Baskerville;font-size:21px;font-weight:400;"><i><strong>See you inside the&nbsp;</strong></i></span></div>
                       <div data-paragraph="true"><span style="font-family:Libre-Baskerville;font-size:21px;font-weight:400;"><i><strong>Intimacy Artist Community! ✨</strong></i></span></div>
                       <div data-paragraph="true">&nbsp;</div>
-                      <div data-paragraph="true"><span style="font-family:Poppins, sans-serif;font-size:16px;font-weight:400;"><i>*Note: &nbsp;it may take up to 1h to receive the welcome email.</i></span><br><span style="font-family:Poppins, sans-serif;font-size:16px;font-weight:400;"><i>To make sure it lands in your inbox,&nbsp;</i></span><br><span style="font-family:Poppins, sans-serif;font-size:14px;font-weight:400;"><i><strong>→ add &nbsp;marilys@empowered-connection.com to your contacts&nbsp;</strong></i></span></div>
+                      <div data-paragraph="true"><span style="font-family:Poppins, sans-serif;font-size:16px;font-weight:400;"><i>*Note: &nbsp;it may take up to 1h to receive the welcome email.</i></span><br><span style="font-family:Poppins, sans-serif;font-size:16px;font-weight:400;"><i>To make sure it lands in your inbox,&nbsp;</i></span><br><span style="font-family:Poppins, sans-serif;font-size:14px;font-weight:400;"><i><strong>→ add &nbsp;info@empowered-connection.com to your contacts&nbsp;</strong></i></span></div>
                       <div data-paragraph="true"><br><span style="font-family:Poppins, sans-serif;font-size:17px;font-weight:400;">For more support, email us ❤</span></div>
                     </div>
                   </div>
