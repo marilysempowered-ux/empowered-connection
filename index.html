@@ -480,17 +480,28 @@
     footer { padding: 1.5rem; flex-direction: column; align-items: flex-start; }
   }
 </style>
+<link rel="stylesheet" href="nav-popup.css">
+<script src="site-extras.js" defer></script>
 </head>
 <body>
 
 <!-- ── NAV ───────────────────────────────────────────────────── -->
 <nav>
   <a href="/" class="nav-logo"><img src="Logo. Dark red.png" alt="Empowered Connection"></a>
-  <ul class="nav-links">
-    <li><a href="/">Coaching &amp; About</a></li>
-    <li><a href="/turn-on-your-life">Turn On Your Life 7-day Challenge</a></li>
-    <li><a href="/conflict-repair-free-guide">Free Conflict Repair Guide</a></li>
-    <li><a href="https://tidycal.com/intimacy-coaching/consultation-with-marilys" target="_blank" class="nav-cta">Request Your Consultation</a></li>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li>
+      <a href="#invitation" class="nav-invite nav-pill" data-ia-open>
+        Receive an Invitation to Intimacy Artistry
+      </a>
+    </li>
+    <li>
+      <a href="https://tidycal.com/intimacy-coaching/consultation-with-marilys" target="_blank" class="nav-invite nav-pill">
+        Schedule a Private Consultation
+      </a>
+    </li>
   </ul>
 </nav>
 
@@ -799,7 +810,7 @@
     <p> © Empowered Connection, 2026 </p>
 </div>
 
-<!-- ── FOOTER ──────────────────────────────────────────────────── */
+<!-- ── FOOTER ──────────────────────────────────────────────────── -->
 <footer>
   <ul class="footer-links">
     <li><a href="/">Coaching &amp; About</a></li>
@@ -829,5 +840,7 @@
     });
   });
 </script>
+<script defer src="/_vercel/insights/script.js"></script>
+<script src="/analytics.js"></script>
 </body>
 </html>
